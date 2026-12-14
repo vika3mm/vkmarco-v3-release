@@ -976,6 +976,6 @@
   "kaggle_ndcg_at_10": {
     "public": 0.62656,
     "private": 0.63197,
-    "source": "user_reported"
+    "source": "kaggle_leaderboard"
   }
 }
