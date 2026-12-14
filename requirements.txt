@@ -1,0 +1,29 @@
+# Reference interpreter: CPython 3.13.12 (64 bit).
+catboost==1.2.10
+click==8.2.1
+colorama==0.4.6; sys_platform == "win32"
+contourpy==1.3.3
+cycler==0.12.1
+fonttools==4.62.0
+graphviz==0.21
+joblib==1.5.3
+kiwisolver==1.5.0
+matplotlib==3.10.8
+narwhals==2.18.0
+nltk==3.9.4
+numpy==2.4.3
+packaging==25.0
+pandas==3.0.1
+pillow==12.1.1
+plotly==6.6.0
+psutil==7.1.0
+pyarrow==22.0.0
+pyparsing==3.3.2
+python-dateutil==2.9.0.post0
+regex==2026.5.9
+scikit-learn==1.8.0
+scipy==1.17.1
+six==1.17.0
+threadpoolctl==3.6.0
+tqdm==4.67.3
+tzdata==2025.3; sys_platform == "win32"
